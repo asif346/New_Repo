@@ -13,10 +13,10 @@ type UserSettings = {
 
 export default function SettingsPage() {
   const [settings, setSettings] = useState<UserSettings>({
-    name: 'Deepak',
-    email: 'deepak@example.com',
-    phone: '+91 9026708662',
-    address: 'Pratapgarh, Uttar Pradesh, India',
+    name: 'Neha',
+    email: 'neha@example.com',
+    phone: '+91 1234567890',
+    address: 'Varansi, Uttar Pradesh, India',
     notifications: true,
   })
 
